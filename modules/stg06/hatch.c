@@ -21,6 +21,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the square of the distance from the camera or player 0 within which a
  * piece stays. HATCH_RANGE is the same for a hatch and its lids */

@@ -21,6 +21,9 @@
 #include "system/texture.h"
 #include "system/util.h"
 #include "vmu/vibration.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* work->scl.x is the speed the panel sends a player off at, and scl.y the
  * steps that player's stick is then ignored for. for as many steps, the

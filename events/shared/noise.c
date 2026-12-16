@@ -9,6 +9,9 @@
 #include "shared/noise.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the white pixels the noise draws each time */
 #define NOISE_PIXELS 1000

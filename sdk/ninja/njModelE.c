@@ -8,6 +8,9 @@
 #include <machine.h>
 #include <ninja.h>
 #include <sg_xpt.h>
+#ifdef NONMATCHING
+#include "engine/dc/dreamcast.h"
+#endif
 
 /* the evalflags that leave a node's position, angles and scale out */
 #define EVAL_UNIT (NJD_EVAL_UNIT_POS | NJD_EVAL_UNIT_ANG | NJD_EVAL_UNIT_SCL)

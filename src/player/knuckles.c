@@ -45,6 +45,9 @@
 #include "system/texture.h"
 #include "system/util.h"
 #include "vmu/vibration.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #define SE_GLIDE_START 748
 #define SE_GLIDE 737

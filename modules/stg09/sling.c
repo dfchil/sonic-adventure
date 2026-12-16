@@ -15,6 +15,9 @@
 #include "system/task.h"
 #include "system/util.h"
 #include "vmu/vibration.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_MODEL sling_left_model;
 extern NJS_MODEL sling_left_lit_model;

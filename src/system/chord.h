@@ -1,7 +1,7 @@
 /* what passes between port.c and the overlay.c that draws the port's
  * overlay on each machine. only port.c, engine/dc/overlay.c and
- * engine/sa1/overlay.c include it. these stay out of port.h, which ninja.h
- * includes, since no other source uses them */
+ * engine/sa1/overlay.c include it. these stay out of port.h, which many
+ * sources include, since no other source uses them */
 #ifndef SYSTEM_CHORD_H
 #define SYSTEM_CHORD_H
 #ifdef NONMATCHING

@@ -15,6 +15,9 @@
 #include "stage/stage.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #define TEXT_1_LENGTH 9
 #define TEXT_2_LENGTH 8

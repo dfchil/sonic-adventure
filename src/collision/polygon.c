@@ -11,6 +11,9 @@
 #include "stage/stage.h"
 #include "system/util.h"
 #include "system/vector.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #ifdef DREAMCAST
 #ifdef NONMATCHING
 #include <kamui.h>

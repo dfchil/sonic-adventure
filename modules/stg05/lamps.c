@@ -18,6 +18,9 @@
 #include "stg05/lamps.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_TEXLIST obj_mountain_texlist;
 extern NJS_OBJECT mountain_lamp_1_object;

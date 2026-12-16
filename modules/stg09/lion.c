@@ -18,6 +18,9 @@
 #include "stg09/quake.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the model the lion draws. its root's children, nodes 0 to 4, are in turn
  * the middle, the right side, node 2, the left side and node 4. nodes 2 and

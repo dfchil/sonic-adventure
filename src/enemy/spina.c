@@ -24,6 +24,9 @@
 #include "sound/sound.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #if REGION <= REGION_JAPAN
 #define TEXT_1_LENGTH 10

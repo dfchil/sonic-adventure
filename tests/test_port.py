@@ -31,8 +31,8 @@ DEFINED = {
     'port_split_wanted': 'src/system/pace.c',
 }
 # the sources that include src/system/chord.h: port.c, which defines the chord and the curtain's count, and each
-# machine's overlay, which gives the chord the pad and draws by the count. ninja.h gives every other source port.h,
-# and a name declared there is one more declaration ahead of every source's code
+# machine's overlay, which gives the chord the pad and draws by the count. every other source takes port.h, so a
+# name declared there is one more declaration ahead of each of them
 SEAM = 'src/system/chord.h'
 SEAM_INCLUDED = ['engine/dc/overlay.c', 'engine/sa1/overlay.c', 'src/system/port.c']
 # each place a name of the toggles, the chord, the curtain or the split appears, as (file, the function or macro

@@ -3,6 +3,9 @@
 #include <machine.h>
 #include <ninja.h>
 #include <sg_xpt.h>
+#ifdef NONMATCHING
+#include "engine/dc/dreamcast.h"
+#endif
 
 /* store a word in the store queue, just below the word stored before it */
 #define SQ_PUT(type, value) (*(type *)--sq = (value))

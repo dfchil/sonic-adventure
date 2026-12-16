@@ -17,6 +17,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_MODEL icecap_gate_model;
 

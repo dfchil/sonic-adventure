@@ -9,6 +9,9 @@
 #include "stg07/textures.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_OBJECT water_surface_object;
 extern NJS_OBJECT ruin_act0_water_1_object;

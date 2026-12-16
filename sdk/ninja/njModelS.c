@@ -11,6 +11,9 @@
 #include <machine.h>
 #include <ninja.h>
 #include <sg_xpt.h>
+#ifdef NONMATCHING
+#include "engine/dc/dreamcast.h"
+#endif
 #ifdef DREAMCAST
 #ifdef NONMATCHING
 #include <sh4zam/shz_vector.h>

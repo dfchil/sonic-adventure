@@ -11,6 +11,7 @@
 #include <sh4zam/shz_xmtrx.h>
 
 #include "sa1/sprite.h"
+#include "engine/dc/dreamcast.h"
 
 /* the points sprite_clip_triangle sends of a triangle, indexed by its corners
  * nearer than the near clip: 4 for its first corner, 2 for its second and 1

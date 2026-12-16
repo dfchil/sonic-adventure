@@ -12,11 +12,11 @@
 #define SA1_LINE3D_H
 
 #include <kamui.h>
-/* ninja.h declares port_draw_aspect, through port.h and dreamcast.h */
 #include <ninja.h>
 #include <sg_xpt.h>
 #include <sh4zam/shz_scalar.h>
 
+#include "engine/dc/dreamcast.h"
 #include "sa1/screen.h"
 #include "sa1/strip.h"
 #include "sa_dc.h"

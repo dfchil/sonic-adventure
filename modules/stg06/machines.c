@@ -15,6 +15,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_ACTION meka_action;
 extern NJS_ACTION tutu_action;

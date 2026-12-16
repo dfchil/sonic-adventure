@@ -40,6 +40,9 @@
 #include "system/texture.h"
 #include "system/util.h"
 #include "vmu/vibration.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* SE_SKATE and SE_HOVER play until stopped */
 #define SE_STEP 782 /* his footsteps, and a light landing */

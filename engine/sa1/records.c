@@ -18,6 +18,7 @@
 #include "ninja/njkamui.h"
 #include "play_math.h"
 #include "sa1.h"
+#include "system/port.h"
 
 /* what the records read of the game's task, in the host's layout */
 struct task {

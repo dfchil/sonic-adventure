@@ -9,6 +9,9 @@
 #include <string.h>
 
 #include "movie/sdk/rnv.h"
+#ifdef NONMATCHING
+#include "engine/dc/dreamcast.h"
+#endif
 
 extern KMVERTEXBUFFDESC _nj_vertex_buffer_;
 

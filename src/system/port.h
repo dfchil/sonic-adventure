@@ -1,5 +1,7 @@
-/* the non-matching code's calls and state that the game reaches. ninja.h
- * and frame.h include it under NONMATCHING. it includes
+/* the non-matching code's calls and state that the game reaches. a source
+ * that names one includes this header itself, under NONMATCHING, or frame.h,
+ * which does. ninja.h leaves it out: nearly every source reads ninja.h, so a
+ * change here would compile them all again. it includes
  * engine/dc/dreamcast.h, which declares the Dreamcast engine's part.
  * chord.h declares what passes between port.c and a machine's overlay */
 #ifndef SYSTEM_PORT_H

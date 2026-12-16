@@ -27,7 +27,7 @@ header gives the Dreamcast's sa_present_live for one layer's formats, and no
 object includes two. The PC's backend draws a resource or a payload alone
 and gives no sa_present_live: the game's adapter gives it out of line. The
 game's port.h and the engine's dreamcast.h include the SDK's types alone,
-since ninja.h includes port.h. The game's frame end asks its mode by the
+so a source can take them without Ninja's declarations. The game's frame end asks its mode by the
 core's calls alone and takes the window it asked and the rate applied, so it
 names none of the picture's 16:9 modes, which a backend makes of what it is
 asked, and the Dreamcast's pacing names none of the rules that say where the
@@ -149,7 +149,7 @@ WIDE = {'port_draw_aspect', 'port_wide_x', 'port_wide_squeezes'}
 DEFINES_LIVE = re.compile(r'\bsa_result\s+sa_present_live\s*\([^;{}]*\)\s*\{')
 FILES = {p.relative_to(ROOT).as_posix() for d in SOURCE_ROOTS for p in (ROOT / d).rglob('*')}
 ROOTS = ('', 'sdk/include', 'src', 'modules', 'events', 'engine/include', 'engine/sa1', 'engine/dc')
-# the headers ninja.h includes, which include none of the SDK's but its types
+# the port's headers, which include none of the SDK's but its types
 TYPES_ONLY = ('src/system/port.h', 'engine/dc/dreamcast.h')
 TYPES = {'sg_xpt.h', 'njtypes.h'}
 WALK_SYSTEM = re.compile(r'(kamui|machine|ninja|sg_xpt)\.h|sh4zam/shz_\w+\.h')

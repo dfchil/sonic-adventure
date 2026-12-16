@@ -47,7 +47,7 @@ The collision index ([`polygon.c`](src/collision/polygon.c)), texture-search mem
 
 Five game sources are purely non-matching: [`pace.c`](src/system/pace.c), [`port.c`](src/system/port.c), [`present.c`](src/system/present.c), [`skip.c`](src/event/skip.c) and [`model.c`](src/draw/model.c). [`NONMATCHING_C`](config/jp/compilers.mk) excludes them from SHC routes and [`config/dreamcast.mk`](config/dreamcast.mk) links them into `1ST_READ.BIN`. All other non-matching game code sits behind guards in shared sources.
 
-- [`port.h`](src/system/port.h) (included by `ninja.h` and `frame.h` via guarded relative paths, and including [`dreamcast.h`](engine/dc/dreamcast.h)) declares toggles, curtain, wide window, 2D pivots, frame end, split frame, model shading and skip.
+- [`port.h`](src/system/port.h) (included by `frame.h` and by each source that names its declarations, and including [`dreamcast.h`](engine/dc/dreamcast.h); `ninja.h` leaves it out, so a change to it recompiles only those sources) declares toggles, curtain, wide window, 2D pivots, frame end, split frame, model shading and skip.
 - [`chord.h`](src/system/chord.h) shares the chord, readout page, note and curtain count strictly among `port.c` and the Dreamcast and PC overlays.
 - `present.c` owns split-frame pacing, records and replays; `pace.c` owns `frame_end` and per-frame mode queries; `port.c` owns toggles, chord, curtain count and `port_view_x`; [`wide.c`](engine/dc/wide.c) sets Dreamcast aspect. `port.o` links after original code/data and before the Dreamcast [overlay](engine/dc/overlay.c) so overlay growth doesn't shift it ([`kernel.txt`](config/jp/1st_read/kernel.txt)).
 

@@ -9,6 +9,9 @@
 #endif
 #include "system/task.h"
 #include "vmu/vibration.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* for a pad with no pack ready */
 #define NO_PORT 0xffffffff

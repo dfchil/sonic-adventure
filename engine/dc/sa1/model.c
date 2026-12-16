@@ -122,6 +122,7 @@
 
 #include "engine/dc/batch.h"
 #include "sa1/live.h"
+#include "system/port.h"
 
 #define OUT_OF_LINE static __attribute__((noinline, noclone))
 

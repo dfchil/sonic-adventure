@@ -4,6 +4,9 @@
 
 #include "minicart/lap.h"
 #include "minicart/object_textures.h" /* NOLINT(misc-include-cleaner) */
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the frames are obj_mini_cart_texlist's textures: cart_lap0 for the label,
  * and cart_lap1 to cart_lap3 for the digits. the stage loads them from

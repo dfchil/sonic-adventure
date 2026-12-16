@@ -23,6 +23,7 @@
 #include "ninja/njkamui.h"
 #include "sa1.h"
 #include "sa_capture.h"
+#include "system/port.h"
 
 /* what the adapter reads of the game */
 int frame_step;

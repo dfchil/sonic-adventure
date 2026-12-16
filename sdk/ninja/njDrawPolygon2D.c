@@ -3,6 +3,9 @@
 #include <machine.h>
 #include <ninja.h>
 #include <sg_xpt.h>
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #ifdef NONMATCHING
 #include "sa1/polygon2d.h"
