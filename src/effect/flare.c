@@ -41,7 +41,7 @@ static void flare_step(struct task *task)
     /* the flare has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprites for the second, each
      * where step 0's camera put it on the screen. step 1 draws the flare for
-     * that picture where port.h's FRAME_DRAWS says, as its own camera sees the
+     * that picture where split.h's FRAME_DRAWS says, as its own camera sees the
      * light. its sprites are njDrawSprite2D's, drawn between present_untimed's
      * begin and end, and stand there for step 0's. where FRAME_DRAWS says not,
      * the pass replays step 0's sprites */

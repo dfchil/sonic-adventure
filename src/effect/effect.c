@@ -310,7 +310,7 @@ static void barrier_spark_draw(struct task *task)
      * picture's pass calls this as the callback too, after the frame's last
      * step, whose draw read the tick before the step counted it. this side
      * draws the pass by that tick: the frame's last less one, or the work's
-     * own where port.h's present_rewound says the pass has given that
+     * own where split.h's present_rewound says the pass has given that
      * step's. so a spark that step counted to 30 draws the list's last
      * texture there. the pause still draws by the frame's last tick, as the
      * tag says */
@@ -351,7 +351,7 @@ static void invincibility_draw(struct task *task)
 
 #ifdef NONMATCHING
     /* step 1 draws the ball for the second picture of a split frame, a
-     * frame of play shown as two pictures, where port.h's FRAME_DRAWS says.
+     * frame of play shown as two pictures, where split.h's FRAME_DRAWS says.
      * in a split frame where it says not, the pass draws it by
      * invincibility_redraw */
     if (!FRAME_DRAWS()) {
@@ -379,7 +379,7 @@ static void invincibility_draw(struct task *task)
 #ifdef NONMATCHING
 /* the ball's callback. the second picture's pass calls it where step 0 drew
  * the ball, and it draws the ball where step 1 drew nothing for that
- * picture, as port.h's frame_later_draws says. elsewhere it draws nothing:
+ * picture, as split.h's frame_later_draws says. elsewhere it draws nothing:
  * SEGA's pause draws nothing of the ball, as shipped */
 static void invincibility_redraw(struct task *task)
 {

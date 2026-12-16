@@ -21,6 +21,9 @@
 #include "system/texture.h"
 #include "system/util.h"
 #include "vmu/vibration.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* work->scl.x is the speed the panel sends a player off at, and scl.y the
  * steps that player's stick is then ignored for. for as many steps, the
@@ -65,7 +68,7 @@ static void dash_panel_draw(struct task *task)
     TURN(njRotateY, work->ang.y + NJM_DEG_ANG(180));
 #ifdef NONMATCHING
     /* the frame steps on after this draw, on a frame's first step alone.
-     * the second picture's pass draws it half a step back, as port.h's
+     * the second picture's pass draws it half a step back, as split.h's
      * HALFWAY_BACK says */
     draw_action(VARS(work)->action, HALFWAY_BACK(VARS(work)->frame, 1.0F));
 #else

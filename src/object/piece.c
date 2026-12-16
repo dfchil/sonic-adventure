@@ -287,7 +287,7 @@ static void piece_draw(NJS_POINT3 *pos, Angle *ang)
     if (frame_step != 0) {
 #ifdef NONMATCHING
         /* no callback draws the piece for the second picture's pass. so
-         * step 1 draws it for that picture where port.h's FRAME_DRAWS is
+         * step 1 draws it for that picture where split.h's FRAME_DRAWS is
          * TRUE. step 0 turns the piece ahead of its draw, so step 1 turns it
          * half a draw's 0x200 past the spin step 0 left, and starts no
          * glint. otherwise the piece shows in the first picture alone */

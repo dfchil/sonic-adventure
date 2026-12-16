@@ -12,6 +12,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* lightning_quad_model's four points, which lightning_draw_segments writes
  * again for each quad it draws */

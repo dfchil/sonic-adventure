@@ -25,6 +25,7 @@
 #include "engine/dc/njsprite.h"
 #include "sdk/ninja/njkamui.h"
 #include "system/frame.h"
+#include "system/port.h"
 
 /* the store queues. once QACR0 and QACR1 hold SQ_AREA(address), a PREF of a
  * queue filled at SQ_BASE | (address & SQ_ADDRESS) sends it to address.

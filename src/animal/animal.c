@@ -29,6 +29,9 @@
 #include "sound/sound.h"
 #include "stage/stage.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/util.h"
 

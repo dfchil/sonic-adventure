@@ -21,6 +21,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the square of the distance from the camera or player 0 within which a
  * piece stays. HATCH_RANGE is the same for a hatch and its lids */
@@ -411,7 +414,7 @@ static void piece_draw_action(struct task *task)
         texture_set_stage();
 #ifdef NONMATCHING
         /* the frame steps on after the draw, on a frame's first step alone.
-         * the second picture's pass draws it half a step back, as port.h's
+         * the second picture's pass draws it half a step back, as split.h's
          * HALFWAY_BACK says */
         draw_action(VARS(work)->model.action,
                     HALFWAY_BACK(VARS(work)->value.frame, 1.0F));

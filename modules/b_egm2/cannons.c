@@ -458,7 +458,7 @@ static void egm2_trail_draw(struct task *task)
     /* the puff steps its frame and then draws. a missile leaves one on a
      * random step, so one that a split frame's step 1 makes drew nothing on
      * step 0, and the second picture's pass calls no callback of it. so the
-     * puff draws on step 1 too, where port.h's FRAME_DRAWS says, between
+     * puff draws on step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end. its sprite is the second picture's
      * own, and stands for the one its task drew on step 0 */
     if (!FRAME_DRAWS()) {

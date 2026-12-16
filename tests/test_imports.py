@@ -635,9 +635,9 @@ class Repository(unittest.TestCase):
         # uses.txt's row for level_item_models[4] gives adv03, the brooch's image, and its row for [6] gives adv02,
         # the claws'. Neither covers the model swapped in, and the row for [4] then covers no use
         none = 'for no stage this source gives it, and config/jp/1st_read/uses.txt gives it no row for'
-        self.assertIn('src/object/level_item.c:253: level_item_models[4] names level_item_shovel_claws_object, which '
+        self.assertIn('src/object/level_item.c:256: level_item_models[4] names level_item_shovel_claws_object, which '
                       f'config/jp/1st_read/imports.txt:137 takes from adv02, {none} adv02', swapped)
-        self.assertIn('src/object/level_item.c:255: level_item_models[6] names level_item_rhythm_brooch_object, which '
+        self.assertIn('src/object/level_item.c:258: level_item_models[6] names level_item_rhythm_brooch_object, which '
                       f'config/jp/1st_read/imports.txt:192 takes from adv03, {none} adv03', swapped)
         self.assertIn("config/jp/1st_read/uses.txt:32: src/object/level_item.c's level_item_models[4] names no import "
                       "from adv03 that its stages don't hold", swapped)

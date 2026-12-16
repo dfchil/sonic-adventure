@@ -13,7 +13,7 @@
  * model.src in these ways.
  * - the draws send nothing while event_skipping is TRUE, when a skip's
  *   curtain covers the screen.
- * - draw_model and draw_model_nested draw on step 1 too where port.h's
+ * - draw_model and draw_model_nested draw on step 1 too where split.h's
  *   FRAME_DRAWS says, for a frame's second picture. they hand the model to
  *   port.h's present_record, so their caller keeps it as that says.
  * - draw_in_view takes the window's aspect, port_view_aspect, where
@@ -42,6 +42,7 @@
 #include "sa1/live.h"
 #include "sdk/ninja/njkamui.h"
 #include "system/frame.h"
+#include "system/port.h"
 
 /* the walk lays out its palettes and scratch by SA1's numbers, which must
  * be model.h's */

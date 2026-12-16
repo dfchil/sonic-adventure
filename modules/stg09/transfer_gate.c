@@ -17,6 +17,9 @@
 #include "stg09/transfer_gate.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_OBJECT transfer_gate_slot_object;
 extern NJS_OBJECT transfer_gate_card_object;

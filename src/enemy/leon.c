@@ -1776,7 +1776,7 @@ struct leon_again {
  * returns FALSE where it draws nothing. the leon has no callback, so the
  * pass of a split frame, a frame of play shown as two pictures, replays
  * step 0's draws of it for the second. step 1 draws it for that picture
- * where port.h's FRAME_DRAWS says. where it says not, the pass replays step
+ * where split.h's FRAME_DRAWS says. where it says not, the pass replays step
  * 0's draws.
  *
  * both draws write as they go: the scale's spring, the tail's curl and

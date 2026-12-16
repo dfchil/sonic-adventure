@@ -68,9 +68,10 @@ engine-test: build/engine/abi/c build/engine/abi/c++ $(ENGINE_SH4) build/engine/
 # test's own, in place of the game and a backend. The host's headers come
 # ahead of the SDK's, which holds a C library's own
 PACE_TESTED := engine/tests/pace.c src/system/pace.c
-build/engine/tests/pace: $(PACE_TESTED) src/system/port.h src/system/frame.h src/progress/demo.h \
-		src/progress/recorder.h src/stage/stage.h sdk/include/ninja.h sdk/include/njtypes.h sdk/include/sg_xpt.h \
-		engine/dc/dreamcast.h engine/dc/sa_dc.h $(ENGINE_INCLUDE)/sa_engine.h engine/engine.mk $(ENGINE_CC)
+build/engine/tests/pace: $(PACE_TESTED) src/system/port.h src/system/split.h src/system/frame.h \
+		src/progress/demo.h src/progress/recorder.h src/stage/stage.h sdk/include/ninja.h sdk/include/njtypes.h \
+		sdk/include/sg_xpt.h engine/dc/dreamcast.h engine/dc/sa_dc.h $(ENGINE_INCLUDE)/sa_engine.h \
+		engine/engine.mk $(ENGINE_CC)
 	$(Q)mkdir -p $(@D)
 	$(Q)$(CC) -std=gnu17 -Wall -Wextra -Werror -DNONMATCHING $(REGION_CPP) -I$(ENGINE_INCLUDE) -Iengine/dc -Isrc \
 		-idirafter sdk/include -o $@ $(PACE_TESTED)
@@ -87,10 +88,10 @@ engine-pace: build/engine/tests/pace
 # image does, so the compile takes no warning of an unused variable
 SAVE_TESTED := engine/tests/save.c src/save/save.c src/system/port.c
 build/engine/tests/save: $(SAVE_TESTED) src/save/save.h src/save/card.h src/save/minigame.h src/system/port.h \
-		src/system/chord.h src/system/pad.h src/system/timer.h src/progress/progress.h src/stage/stage.h \
-		src/player/player.h src/collision/ground.h src/hud/hud.h sdk/include/ninja.h sdk/include/njtypes.h \
-		sdk/include/sg_xpt.h sdk/include/shinobi.h sdk/include/machine.h engine/dc/dreamcast.h engine/engine.mk \
-		$(ENGINE_CC)
+		src/system/split.h src/system/chord.h src/system/pad.h src/system/timer.h src/progress/progress.h \
+		src/stage/stage.h src/player/player.h src/collision/ground.h src/hud/hud.h sdk/include/ninja.h \
+		sdk/include/njtypes.h sdk/include/sg_xpt.h sdk/include/shinobi.h sdk/include/machine.h \
+		engine/dc/dreamcast.h engine/engine.mk $(ENGINE_CC)
 	$(Q)mkdir -p $(@D)
 	$(Q)$(CC) -std=gnu17 -Wall -Wextra -Werror -Wno-unused-variable -DNONMATCHING $(REGION_CPP) -Isrc -idirafter sdk/include \
 		-o $@ $(SAVE_TESTED)

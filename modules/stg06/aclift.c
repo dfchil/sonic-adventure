@@ -1786,7 +1786,7 @@ static void missile_draw(struct task_work *work, struct lockon_target *record)
 #ifdef NONMATCHING
     /* the missile has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, replays step 0's draw of it for the
-     * second. step 1 draws it for that picture where port.h's FRAME_DRAWS
+     * second. step 1 draws it for that picture where split.h's FRAME_DRAWS
      * says. where it says not, the pass replays step 0's draw */
     if (!FRAME_DRAWS()) {
         return;
@@ -2196,7 +2196,7 @@ static void aircraft_draw(struct task_work *work, struct lockon_target *record)
 #ifdef NONMATCHING
     /* the aircraft has no callback, so a split frame's pass replays step
      * 0's draws of it for the second picture. step 1 draws it for that
-     * picture where port.h's FRAME_DRAWS says. its lamps' sprites, drawn
+     * picture where split.h's FRAME_DRAWS says. its lamps' sprites, drawn
      * between present_untimed's begin and end, stand there for step 0's.
      * where FRAME_DRAWS says not, the pass replays step 0's draws */
     if (!FRAME_DRAWS()) {

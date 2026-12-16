@@ -11,6 +11,9 @@
 #include "stage/stage.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #ifdef DREAMCAST
 #ifdef NONMATCHING
 #include <sh4zam/shz_mem.h>

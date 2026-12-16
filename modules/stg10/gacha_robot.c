@@ -1200,7 +1200,7 @@ static void gacha_robot_draw_at(struct task_work *work,
 #ifdef NONMATCHING
     /* in ROBOT_FUSE, step 1 draws the spark, so the second picture's pass
      * skips the robot's callback. step 1 draws the robot and its shadow
-     * too, where port.h's FRAME_DRAWS says */
+     * too, where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

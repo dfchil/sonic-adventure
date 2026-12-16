@@ -40,6 +40,9 @@
 #include "system/texture.h"
 #endif
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #define TEXT_1_LENGTH 8
 #define TEXT_2_LENGTH 7

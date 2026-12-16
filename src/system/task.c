@@ -8,6 +8,7 @@
 #include "system/task.h"
 #include "system/util.h"
 #ifdef NONMATCHING
+#include "system/port.h"
 #ifdef DREAMCAST
 #include <shinobi.h>
 

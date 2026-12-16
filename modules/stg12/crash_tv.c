@@ -256,7 +256,7 @@ static void crash_tv_draw(struct task *task)
     /* outside the set editor, the TV draws whole on the step it breaks
      * alone, and draws nothing ahead of it. so where a split frame's step 1
      * breaks it, the second picture's pass calls no callback of it. so it
-     * draws on step 1 too, where port.h's FRAME_DRAWS says, between
+     * draws on step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end, beside the pieces and chips that
      * step makes. a model drawn there keeps the pass off the TV */
     if (FRAME_DRAWS()) {
@@ -335,7 +335,7 @@ static void crash_tv_piece_draw(struct task *task)
     /* the piece moves and then draws. the TV's break makes the pieces and
      * steps them at once, so those a split frame's step 1 makes drew
      * nothing on step 0, and the second picture's pass calls no callback
-     * of theirs. so a piece draws on step 1 too, where port.h's FRAME_DRAWS
+     * of theirs. so a piece draws on step 1 too, where split.h's FRAME_DRAWS
      * says, between present_untimed's begin and end. a model drawn there
      * keeps the pass off the piece */
     if (FRAME_DRAWS()) {

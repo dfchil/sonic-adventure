@@ -17,6 +17,9 @@
 #include "player/player.h"
 #include "stg12/jellyfish.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/util.h"
 

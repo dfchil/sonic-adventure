@@ -125,7 +125,7 @@ static void water_drop_draw(struct task *task)
 #ifdef NONMATCHING
     /* the drops move after the step draws them, from a list the second
      * picture's pass gives no earlier value of. so step 1 draws them for
-     * that picture too, where port.h's FRAME_DRAWS says. between
+     * that picture too, where split.h's FRAME_DRAWS says. between
      * present_untimed's begin and end, their sprites stand there for step
      * 0's */
     if (!FRAME_DRAWS()) {

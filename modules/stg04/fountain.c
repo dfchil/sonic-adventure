@@ -188,7 +188,7 @@ static void fountain_draw(struct task *task)
     /* the fountain has children, so the second picture's pass gives its
      * callback no earlier work, and the jet drawn there would show the
      * next first picture's pulse, wobble and water frame. step 1 draws the
-     * jet for that picture where port.h's FRAME_DRAWS says, as that step
+     * jet for that picture where split.h's FRAME_DRAWS says, as that step
      * found it, and the pass then makes no call. where it says not, the
      * pass's call draws the jet as the frame left it. step 0 alone keeps
      * the texlist in the work, as the shipped draw does */

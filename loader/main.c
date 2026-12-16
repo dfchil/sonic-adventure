@@ -7,6 +7,9 @@
 #include "loader/main.h"
 #include "loader/sbinit.h"
 #include "loader/sdk/gdfs.h"
+#ifdef NONMATCHING
+#include "src/system/port.h"
+#endif
 
 /* the overlay library's handle and the GD file system's, in the first two
  * entries of the OVS_LIBTBL at OVD_DEF_LIBTBL_ADR. each entry takes 8

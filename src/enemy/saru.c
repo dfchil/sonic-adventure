@@ -2096,7 +2096,7 @@ static void saru_bomb_draw(struct task_work *work, struct lockon_target *record)
 #ifdef NONMATCHING
     /* the bomb has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, replays step 0's draw of it for the
-     * second. step 1 draws it for that picture where port.h's FRAME_DRAWS
+     * second. step 1 draws it for that picture where split.h's FRAME_DRAWS
      * says, by saru_bomb_draw_still. the spring, the fuse, the ground and
      * the spark stay step 0's, as shipped. where FRAME_DRAWS says not, the
      * pass replays step 0's draw. it does so too where saru_bomb_touch set
@@ -2687,7 +2687,7 @@ static void saru_draw(struct task *task)
 #ifdef NONMATCHING
         /* a standing saru's draw advances the blend after it, on a frame's
          * first step alone. the second picture's pass draws it half a step
-         * back, as port.h's HALFWAY_BACK says. a saru that walks or throws
+         * back, as split.h's HALFWAY_BACK says. a saru that walks or throws
          * advances it on each step */
         draw_action_link(
             &action, work->mode == SARU_WALK_ON ||

@@ -401,7 +401,7 @@ static void leaf_swarm_step(struct task *task)
  * step's draw. so step 1's draw shows it half a move and half a turn on, at
  * the speed step 0 left: the next first step changes that speed by
  * CLOSE_ACCEL on each axis before it moves the leaf. timer 1 stops across
- * it, as port.h's present_untimed says */
+ * it, as split.h's present_untimed says */
 static void windy_path_leaf_halfway(struct task_work *work)
 {
     NJS_VECTOR *speed = &LEAF_SPEED(work);

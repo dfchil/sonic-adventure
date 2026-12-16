@@ -74,7 +74,7 @@ static void snow_burst_step(struct task *task)
     /* the burst has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, replays step 0's sprite for the second,
      * at step 0's image. step 1 draws the burst for that picture where
-     * port.h's FRAME_DRAWS says. its sprite, drawn between present_untimed's
+     * split.h's FRAME_DRAWS says. its sprite, drawn between present_untimed's
      * begin and end, stands there for step 0's. where FRAME_DRAWS says not,
      * the pass replays step 0's sprite */
     if (FRAME_DRAWS()) {

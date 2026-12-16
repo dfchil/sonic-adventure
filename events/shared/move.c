@@ -19,6 +19,9 @@
 #include "shared/mover.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* d degrees in angle units, plus a half and truncated toward 0 */
 #define DEGREES_TO_ANGLE(d) ((Angle)(((d) * ANGLE_PER_DEGREE) + 0.5F))

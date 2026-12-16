@@ -13,6 +13,9 @@
 #include "shooting/shot.h"
 #include "stage/stage.h"
 #include "system/task.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #define TEXT_1_LENGTH 13
 #include "shooting/hud/text.inc"

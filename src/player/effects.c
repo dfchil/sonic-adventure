@@ -901,7 +901,7 @@ static void bubbles_draw(struct task *task)
 #ifdef NONMATCHING
 /* the store of the follow and shrink balls, the port's own. each such ball's
  * step draws the ball from its scl and ang, and then moves them on. in a
- * split frame whose later steps draw nothing, as port.h's frame_later_draws
+ * split frame whose later steps draw nothing, as split.h's frame_later_draws
  * says, the second picture's pass draws the ball by its callback, from the
  * work as the frame's last step left it: where the next first picture draws
  * it. so each later step of such a frame keeps the ball's scl and ang here

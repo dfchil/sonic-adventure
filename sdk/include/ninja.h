@@ -1304,12 +1304,6 @@ extern NJS_TEXSURFACE _nj_framebuffer_surface0_;
 extern NJS_TEXSURFACE _nj_framebuffer_surface1_;
 void njInitSprite(void);
 #ifdef NONMATCHING
-/* port.h declares the non-matching code's calls and state. through
- * engine/dc/dreamcast.h it declares the Dreamcast engine's too, among them
- * the 16:9 squeeze of the 2D draws. its path is relative to this header,
- * since not every compile searches the tree's root */
-#include "../../src/system/port.h"
-
 #ifdef DREAMCAST
 #include <ninja_zam.h>
 #else

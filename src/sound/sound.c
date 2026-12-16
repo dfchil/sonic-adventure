@@ -23,6 +23,9 @@
 #endif
 #include "system/loader.h"
 #include "system/pad.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/timer.h"
 

@@ -103,7 +103,7 @@ static void coin_spray_draw(struct task *task)
 #ifdef NONMATCHING
     /* the pieces move after the step draws them, from a list the second
      * picture's pass gives no earlier value of. so step 1 draws them for
-     * that picture too, where port.h's FRAME_DRAWS says, and the pass skips
+     * that picture too, where split.h's FRAME_DRAWS says, and the pass skips
      * this callback */
     if (!FRAME_DRAWS()) {
         return;

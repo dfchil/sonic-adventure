@@ -20,6 +20,9 @@
 #include "system/pad.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the copies' last blend. raise_leg and lower_leg set POSE_RAISE and
  * POSE_LOWER, which stay set once the blend ends. POSE_ALL marks the walk or

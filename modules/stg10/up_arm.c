@@ -663,7 +663,7 @@ static void up_arm_draw(struct task *task)
 #ifdef NONMATCHING
     /* the arm draws and then moves, and its pieces fly in a record the
      * pass gives no earlier value of. so step 1 draws it too, where
-     * port.h's FRAME_DRAWS says */
+     * split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

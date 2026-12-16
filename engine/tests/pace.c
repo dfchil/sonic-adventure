@@ -14,6 +14,7 @@
 #include "sa_dc.h"
 #include "stage/stage.h"
 #include "system/frame.h"
+#include "system/port.h"
 
 /* what frame_end reads of the game: a stage in play at two steps and two
  * vsyncs a frame. the 60 fps toggle is on, so each frame asks 60 */

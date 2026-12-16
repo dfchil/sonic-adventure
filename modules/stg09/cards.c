@@ -18,6 +18,9 @@
 #include "stg09/obj_casino_textures.h" /* NOLINT(misc-include-cleaner) */
 #include "stg09/pinball.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/util.h"
 
@@ -238,7 +241,7 @@ static void card_hand_run(struct task *task)
 #ifdef NONMATCHING
     /* the hand has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, would replay step 0's 2D for the second.
-     * step 1 draws the hand for that picture where port.h's FRAME_DRAWS
+     * step 1 draws the hand for that picture where split.h's FRAME_DRAWS
      * says, its blink as that step counted it down. every piece of its 2D
      * is an njDrawSprite2D sprite, drawn between present_untimed's begin
      * and end, so step 1's stand there for its task's step 0 2D, and each
@@ -543,7 +546,7 @@ static void card_sparkle_run(struct task *task)
 #ifdef NONMATCHING
     /* a sparkle has no callback, so the pass of a split frame would replay
      * step 0's sprite for the second picture. step 1 draws the sprite for
-     * that picture where port.h's FRAME_DRAWS says, between
+     * that picture where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end, where it stands for the step 0
      * sprite. step 0 moves the sparkle out 1 and down 2 after its draw, so
      * step 1 draws it half that back, halfway between the first pictures,

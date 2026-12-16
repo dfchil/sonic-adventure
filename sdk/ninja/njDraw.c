@@ -5,6 +5,7 @@
 #include <kamui.h>
 
 #include "sa1/polygon.h"
+#include "system/port.h"
 
 /* make dc builds njDrawPolygon, njDrawTexture and njDrawTextureMemList from
  * the C below. that C is SA1's layer for Ninja's screen polygons on the

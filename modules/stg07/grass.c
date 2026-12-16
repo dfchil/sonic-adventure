@@ -161,7 +161,7 @@ static void grass_leaf_step(struct task *task)
     }
 #ifdef NONMATCHING
     /* in a split frame, which shows two pictures, a step draws the leaf only
-     * where port.h's FRAME_DRAWS says */
+     * where split.h's FRAME_DRAWS says */
     if (!frame_split || FRAME_DRAWS()) {
         grass_leaf_draw(task);
     }

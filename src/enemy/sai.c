@@ -856,7 +856,7 @@ static void sai_draw(struct task *task)
      * when frame_later_draws is FALSE. it then draws what sai_animate draws:
      * the jet, and the sai where draw_in_view passes. the jet takes the
      * material sai_animate_jet gives the tick the last step found. that is
-     * the tick before the frame's last, or the work's own where port.h's
+     * the tick before the frame's last, or the work's own where split.h's
      * present_rewound says the pass has given it. the tick and the material
      * go back after */
     if (frame_redrawing) {

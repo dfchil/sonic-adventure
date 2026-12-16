@@ -10,6 +10,7 @@
 
 #include "collision/mesh.h"
 #include "collision/polygon.h"
+#include "system/port.h"
 
 /* mesh.h points each call of polygon_find_heights outside polygon.c at
  * polygon.c's indexed search. here the name is the shipped search's, which

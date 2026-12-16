@@ -16,6 +16,7 @@
 #include "rules.h"
 #include "sa1.h"
 #include "sa_engine.h"
+#include "system/port.h"
 
 void njInitGlobal(void);
 

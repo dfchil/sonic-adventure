@@ -529,7 +529,7 @@ static void futa_draw(struct task *task)
 #ifdef NONMATCHING
     /* a broken lid's pieces move after the step draws them, from a record
      * the second picture's pass gives no earlier value of. so step 1 draws
-     * the lid for that picture too, where port.h's FRAME_DRAWS says */
+     * the lid for that picture too, where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS() ||
         !draw_in_view_any_step(work->pos.x, work->pos.y, work->pos.z,
                                FUTA(work)->futa->whole->model->r +

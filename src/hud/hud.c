@@ -31,6 +31,9 @@
 #include "system/language.h"
 #endif
 #include "system/pad.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/texlists.h"
 #include "system/texture.h"

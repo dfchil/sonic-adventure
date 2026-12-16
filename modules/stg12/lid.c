@@ -224,7 +224,7 @@ static void shelter_lid_piece_draw(struct task *task)
 #ifdef NONMATCHING
     /* the piece's step turns it, draws it and then moves it. the pass
      * would draw the place the next first picture shows, so step 1 draws
-     * it too, where port.h's FRAME_DRAWS says */
+     * it too, where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

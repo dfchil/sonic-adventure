@@ -20,6 +20,9 @@
 #include "system/bitmap.h"
 #include "system/frame.h"
 #include "system/loader.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/timer.h"
 
 /* the fog color and table in the ruin's module. the hook that reads them

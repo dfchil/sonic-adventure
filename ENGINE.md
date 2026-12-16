@@ -137,7 +137,7 @@ The opaque list streams directly to the tile accelerator as the game writes it; 
 
 A split frame produces two pictures for one game frame without doubling simulation steps. The first picture takes step 0's draws; the second takes step 1's and replays needed draws from step 0.
 
-**Keeping simulation state intact.** Because the shipped game has no second draw pass, the extra pass must leave everything a game step reads unchanged ([`port.h`](src/system/port.h)). It preserves `rand()` state and, after running draw callbacks, restores each object's work record, each player's motion, record and shapes, and any extra bytes the object registered. SEGA calls that register collisions, spawn particles or play sounds are suppressed during the pass; callbacks writing any other game-read state restore it themselves.
+**Keeping simulation state intact.** Because the shipped game has no second draw pass, the extra pass must leave everything a game step reads unchanged ([`split.h`](src/system/split.h)). It preserves `rand()` state and, after running draw callbacks, restores each object's work record, each player's motion, record and shapes, and any extra bytes the object registered. SEGA calls that register collisions, spawn particles or play sounds are suppressed during the pass; callbacks writing any other game-read state restore it themselves.
 
 HUD counters (rings, lives and time) draw after the steps. The second picture shows their end-of-frame values, and the next frame's first picture normally shows their post-step-0 values so hundredths advance on every picture. If a frame fills every object-marking slot, the next frame's first picture shows the previous frame's final HUD values instead.
 

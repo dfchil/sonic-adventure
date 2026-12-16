@@ -36,7 +36,7 @@ void fun_8c054be0(void);
 void fun_8c054be4(void);
 
 #ifdef NONMATCHING
-#include "port.h"
+#include "split.h"
 #endif
 
 #endif

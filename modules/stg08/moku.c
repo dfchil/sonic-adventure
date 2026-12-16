@@ -55,7 +55,7 @@ static void moku_run(struct task *task)
     if (!placement_try_leave(task)) {
 #ifdef NONMATCHING
         /* in a split frame, which shows two pictures, a step draws the
-         * tree only where port.h's FRAME_DRAWS says */
+         * tree only where split.h's FRAME_DRAWS says */
         if (!frame_split || FRAME_DRAWS()) {
             moku_draw(task);
         }

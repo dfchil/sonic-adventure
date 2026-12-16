@@ -13,6 +13,9 @@
 #include "stg05/machine.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_TEXLIST obj_mountain_texlist;
 extern NJS_ACTION mountain_machine_action;
@@ -139,7 +142,7 @@ static void mountain_machine_draw(struct task *task)
         TURN_VIA(njRotateY, work->ang.y, ang);
 #ifdef NONMATCHING
         /* the frame steps on after the draw, on a frame's first step alone.
-         * the second picture's pass draws it half a step back, as port.h's
+         * the second picture's pass draws it half a step back, as split.h's
          * HALFWAY_BACK says */
         draw_action(&mountain_machine_action,
                     HALFWAY_BACK(VARS(work)->frame, MACHINE_SPEED));

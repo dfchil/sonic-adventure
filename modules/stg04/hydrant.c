@@ -270,7 +270,7 @@ static void hydrant_body_draw(struct task_work *work)
 #ifdef NONMATCHING
     /* the knocked hydrant has no callback, so the pass of a split frame, a
      * frame of play shown as two pictures, replays step 0's draw of it for
-     * the second. step 1 draws it for that picture where port.h's
+     * the second. step 1 draws it for that picture where split.h's
      * FRAME_DRAWS says. where it says not, the pass replays step 0's draw */
     if (!FRAME_DRAWS()) {
         return;

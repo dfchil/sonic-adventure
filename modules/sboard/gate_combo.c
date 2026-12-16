@@ -9,6 +9,9 @@
 #include "sboard/gate_combo.h"
 #include "stage/stage.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/task_desc.h"
 

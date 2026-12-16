@@ -10,6 +10,9 @@
 #include "stg05/gear.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_TEXLIST obj_mountain_texlist;
 extern NJS_ACTION gear_action;

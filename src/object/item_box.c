@@ -25,6 +25,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* every item plays SE_ITEM. in E-102's game, the speed up also plays
  * SE_E102_SPEED_UP, and every other item SE_E102_ITEM */

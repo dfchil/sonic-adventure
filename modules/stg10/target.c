@@ -779,7 +779,7 @@ static void pop_up_target_draw(struct task *task)
 #ifdef NONMATCHING
     /* the box draws ahead of its board's step, which drops the board's
      * pieces in a record the pass gives no earlier value of. so step 1
-     * draws it too, where port.h's FRAME_DRAWS says */
+     * draws it too, where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

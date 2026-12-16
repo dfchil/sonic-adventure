@@ -24,6 +24,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_OBJECT traffic_car_object;
 extern NJS_OBJECT police_car_object;

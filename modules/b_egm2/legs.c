@@ -426,7 +426,7 @@ static void stomp_wall_step(struct task *task)
     /* the wall has no callback, and Ninja's draws of it are kept for no
      * replay. so the second picture of a split frame, a frame of play shown
      * as two pictures, shows no wall unless a step draws one for it. step 1
-     * draws the wall for that picture where port.h's FRAME_DRAWS says. where
+     * draws the wall for that picture where split.h's FRAME_DRAWS says. where
      * it says not, the wall shows in the first picture alone. step 0 alone
      * tries to leave, as shipped */
     if (FRAME_DRAWS()) {
@@ -483,7 +483,7 @@ static void stomp_ripple_step(struct task *task)
     /* the ripple has no callback, and Ninja's draw of it is kept for no
      * replay. so the second picture of a split frame shows no ripple unless
      * a step draws one for it. step 1 draws the ripple for that picture
-     * where port.h's FRAME_DRAWS says. where it says not, the ripple shows
+     * where split.h's FRAME_DRAWS says. where it says not, the ripple shows
      * in the first picture alone */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);

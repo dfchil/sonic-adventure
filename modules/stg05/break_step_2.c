@@ -614,7 +614,7 @@ static void break_step_2_block_draw(struct task *task)
      * pass of a split frame, a frame of play shown as two pictures, calls
      * this for the second, and finds that record as the frame left it, a
      * step past what the block's last step found. step 1 draws the block
-     * for that picture where port.h's FRAME_DRAWS says, and the pass then
+     * for that picture where split.h's FRAME_DRAWS says, and the pass then
      * makes no call for it. where FRAME_DRAWS says not, the pass's call
      * draws it */
     if (!FRAME_DRAWS()) {

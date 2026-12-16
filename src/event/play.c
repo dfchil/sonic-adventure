@@ -27,6 +27,9 @@
 #include "system/frame.h"
 #include "system/loader.h"
 #include "system/pad.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/thread.h"

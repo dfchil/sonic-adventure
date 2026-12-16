@@ -19,6 +19,9 @@
 #include "stg09/pinball.h"
 #include "stg09/roll_prize.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/util.h"
 

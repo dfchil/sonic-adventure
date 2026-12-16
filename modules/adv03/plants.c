@@ -14,6 +14,9 @@
 #include "sound/sound.h"
 #include "system/task.h"
 #include "system/texture.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_ACTION shida_action;
 extern NJS_ACTION sotetsu_action;

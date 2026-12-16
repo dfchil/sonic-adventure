@@ -6076,7 +6076,7 @@ static int case_touches(void)
     return 0;
 }
 
-/* 49. port.h's HALFWAY_BACK: half a step back in the second picture's pass,
+/* 49. split.h's HALFWAY_BACK: half a step back in the second picture's pass,
  * but for a value below half a step, and the value itself outside the
  * pass */
 static int case_halfway_back(void)
@@ -7262,7 +7262,7 @@ static void empty_step(struct task *task)
     task->work->pos.x += 1.0F;
 }
 
-/* 60. a block of no bytes, which port.h's present_read refuses as it
+/* 60. a block of no bytes, which split.h's present_read refuses as it
  * refuses a null one: the watch takes it for no block, and the task is
  * armed for its pose alone */
 static int case_empty(void)

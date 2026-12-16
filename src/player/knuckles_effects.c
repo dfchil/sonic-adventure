@@ -220,7 +220,7 @@ void knuckles_fist_flash_step(struct task *task)
     /* the flash has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprite for the second, at step
      * 0's frame of the flash. step 1 draws the flash for that picture where
-     * port.h's FRAME_DRAWS says. its sprite, drawn between present_untimed's
+     * split.h's FRAME_DRAWS says. its sprite, drawn between present_untimed's
      * begin and end, stands there for step 0's. where FRAME_DRAWS says not,
      * the pass replays step 0's sprite */
     if (FRAME_DRAWS()) {
@@ -865,7 +865,7 @@ void knuckles_draw_radar_sprite(NJS_POINT3 *pos, int sprite, Float scale,
     /* the radar, the taken piece's sprite and the icons have no callback, so
      * the pass of a split frame, a frame of play shown as two pictures,
      * replays step 0's 2D for the second. step 1 draws each for that picture
-     * where port.h's FRAME_DRAWS says, as that step pulsed, flew or blinked
+     * where split.h's FRAME_DRAWS says, as that step pulsed, flew or blinked
      * it. its njDrawSprite2D sprite, drawn between present_untimed's begin
      * and end, stands there for its task's step 0 2D. where FRAME_DRAWS says
      * not, the pass replays step 0's 2D */
@@ -1241,7 +1241,7 @@ void knuckles_draw_aura(NJS_POINT3 *pos, Float pulse)
     /* knuckles_heat_step, whose task draws the aura, has no callback, so a
      * split frame's pass replays step 0's draw of it for the second picture, a
      * step behind the player. step 1 draws the aura for that picture where
-     * port.h's FRAME_DRAWS says. where it says not, the pass replays step 0's
+     * split.h's FRAME_DRAWS says. where it says not, the pass replays step 0's
      * draw */
     if (!FRAME_DRAWS()) {
         return;
@@ -1319,7 +1319,7 @@ static void pulse_step(struct task *task)
 #ifdef NONMATCHING
     /* the pulse has no callback, so a split frame's pass replays step 0's draw
      * of the pulse's aura for the second picture. step 1 draws the pulse for
-     * that picture where port.h's FRAME_DRAWS says, round the player's shape
+     * that picture where split.h's FRAME_DRAWS says, round the player's shape
      * as the player's step left it. where it says not, the pass replays step
      * 0's draw. the pulse draws pulse_aura's model, whose material names
      * texture 2, and leaves the aura's material at the aura's texture */
@@ -1488,7 +1488,7 @@ void knuckles_trail_draw(struct task_work *work)
     }
 #ifdef NONMATCHING
     /* no callback draws the trail for the second picture's pass, so step 1
-     * draws it for that picture where port.h's FRAME_DRAWS says. where it
+     * draws it for that picture where split.h's FRAME_DRAWS says. where it
      * says not, the trail shows in the first picture alone */
     if (FRAME_DRAWS()) {
 #else

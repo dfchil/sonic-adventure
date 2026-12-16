@@ -13,6 +13,7 @@
 #include "native.h"
 #include "play_math.h"
 #include "sa1.h"
+#include "system/port.h"
 
 /* njSetkmColorMode's mode for a sprite's strip in list, COLOR_MODE_OPAQUE or
  * COLOR_MODE_TRANS, as engine/dc/njsprite.h gives it */

@@ -10,6 +10,9 @@
 
 #include "draw/text.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* a store queue writes to the 64 MB area its QACR register selects, at the
  * offset its own address carries. SQ_AREA(ptr) is ptr's area as QACR takes

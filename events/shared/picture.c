@@ -7,6 +7,9 @@
 #if REGION > REGION_JAPAN
 #include "system/frame.h"
 #endif
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 
 /* the picture's view of its task's work. from byte 8 on, its fields lie

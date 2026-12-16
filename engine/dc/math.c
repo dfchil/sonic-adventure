@@ -9,6 +9,7 @@
 
 #include "system/math.h"
 #include "system/util.h"
+#include "system/port.h"
 
 /* math.h's macros that run these functions' helpers inline. this file
  * defines the functions from the helpers */

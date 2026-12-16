@@ -32,6 +32,9 @@
 #include "stage/stage.h"
 #include "system/frame.h"
 #include "system/pad.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/texlists.h" /* NOLINT(misc-include-cleaner) */
 #include "system/util.h"
@@ -814,7 +817,7 @@ static void fishing_hud_show(struct task *task)
 #ifdef NONMATCHING
     /* the hud task's callback draws nothing in the second picture's pass, so
      * the pass would replay the hud as step 0 drew it. so the step draws on
-     * step 1 too, where port.h's FRAME_DRAWS says, between
+     * step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end. its njDrawSprite2D sprites are all
      * the 2D the step draws, so they stand for its step 0 2D in the second
      * picture. only step 0 sets the shown rings and lives, and steps the

@@ -27,6 +27,9 @@
 #else
 #include "system/frame.h"
 #endif
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
@@ -552,7 +555,7 @@ static void enemy_piece_draw(struct task_work *work)
 #ifdef NONMATCHING
     /* a piece has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, replays step 0's draw of it for the
-     * second. step 1 draws it for that picture where port.h's FRAME_DRAWS
+     * second. step 1 draws it for that picture where split.h's FRAME_DRAWS
      * says. where it says not, the pass replays step 0's draw */
     if (!FRAME_DRAWS()) {
         return;

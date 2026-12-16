@@ -20,6 +20,7 @@
 #include "sound/stream.h"
 #include "system/frame.h"
 #include "system/pad.h"
+#include "system/port.h"
 #include "system/task.h"
 #include "system/timer.h"
 #include "system/util.h"

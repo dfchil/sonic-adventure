@@ -122,6 +122,8 @@
 
 #include "engine/dc/batch.h"
 #include "sa1/live.h"
+/* LINKED_LAST and LINKED_LAST_DATA are port.h's, which src/draw/model.c
+ * includes ahead of this file. the walk names nothing else of it */
 
 #define OUT_OF_LINE static __attribute__((noinline, noclone))
 

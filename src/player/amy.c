@@ -7463,7 +7463,7 @@ static void amy_afterimage_step(struct task *task)
 #ifdef NONMATCHING
     /* the afterimage has no callback, so the pass of a split frame, a frame
      * of play shown as two pictures, replays step 0's draws for the second.
-     * step 1 draws it for that picture where port.h's FRAME_DRAWS says, as
+     * step 1 draws it for that picture where split.h's FRAME_DRAWS says, as
      * that step aged it, with the afterimages that step made. its models,
      * drawn between present_untimed's begin and end, keep the pass off the
      * task. where FRAME_DRAWS says not, the pass replays step 0's draws */

@@ -72,7 +72,7 @@
  * rewindable and rewind_give say which tasks' callbacks find the frame's
  * last work still: a player's and that of a task with a child among them.
  * a step whose task draws from a record the pass can give no earlier value
- * of asks for the frame's last work by port.h's present_plain, as a Sky
+ * of asks for the frame's last work by split.h's present_plain, as a Sky
  * Deck shell does for its trail.
  *
  * each armed task takes one of REWIND_MOST slots, in the order step 0 runs
@@ -88,7 +88,7 @@
  *
  * a kind of task may draw from a record outside its work, as a floating
  * item box draws its panel's turn and a Kiki the frame of its action. its
- * draw names those bytes, a block, by port.h's present_read: in its step
+ * draw names those bytes, a block, by split.h's present_read: in its step
  * ahead of the step's draws, and in its callback ahead of its reads. the
  * block takes the pose's rule, with a verdict of its own beside the pose's
  * and the wider set's. on step 0 the watch keeps the block as the step's
@@ -125,7 +125,7 @@
  * scroll them. step 0's draw so shows those bytes as the step ahead of it left
  * them. the pass follows the frame's last step, and would show the state the
  * next first picture shows: a scroll would move in every other picture. the
- * writer names the bytes by port.h's present_found as each of its later steps
+ * writer names the bytes by split.h's present_found as each of its later steps
  * begins. the pass's callbacks then find each block the frame's last step
  * named, as that step found it, and the frame's last bytes go back ahead of
  * the pass's tail. a last step that names none leaves them each block as the
@@ -172,7 +172,7 @@
  * has drawn.
  *
  * a step may draw for the second picture itself. a game source lets its
- * task's gated draw run on step 1 too, where port.h's FRAME_DRAWS says,
+ * task's gated draw run on step 1 too, where split.h's FRAME_DRAWS says,
  * between present_untimed's begin and end. a task with no callback so shows
  * what its own step 1 found, in place of step 0's draws again. a model it
  * draws there keeps the pass off the task, as any model step 1 draws does.
@@ -185,10 +185,10 @@
  * a step draws nothing there, and the pass draws its task as it draws any
  * other, by its callback or by the replay of its step 0 draws.
  *
- * a picture must change nothing a step reads. port.h's frame_redrawing says how
- * the pass keeps that rule. a callback that writes anything else a step reads
- * still breaks it. the first picture's layers' emits, the hud's redraw among
- * them, run between two steps, outside the pass, with rand()'s state kept
+ * a picture must change nothing a step reads. split.h's frame_redrawing says
+ * how the pass keeps that rule. a callback that writes anything else a step
+ * reads still breaks it. the first picture's layers' emits, the hud's redraw
+ * among them, run between two steps, outside the pass, with rand()'s state kept
  * across them, as port.h's present_layer says.
  *
  * a value that SEGA's code changes once a frame, on step 0 alone, would
@@ -200,7 +200,7 @@
  * advances. the second picture shows a vsync after the first, so a game
  * source may draw such a value halfway. where the first picture showed it
  * before the change, the source draws it half the change back from the
- * frame's last, halfway between the two first pictures, as port.h's
+ * frame's last, halfway between the two first pictures, as split.h's
  * HALFWAY_BACK does. where the first picture showed the change, it draws it
  * half the next change on. it does so in its callback while frame_redrawing
  * is TRUE, in its own draw on step 1 between present_untimed's begin and
@@ -222,7 +222,7 @@
  * main camera takes that pose on each step. camera_work so moves over the
  * later steps alone, and each pose would show in two pictures. a frame's
  * camera can stand over step 0 after the last frame's moved so. step 1's
- * models and sprite_draw_3d sprites then draw nothing, as port.h's FRAME_DRAWS
+ * models and sprite_draw_3d sprites then draw nothing, as split.h's FRAME_DRAWS
  * says. they would take step 1's view. the pass draws each task step 0 drew
  * for instead, but for the sprites present_record refuses. where the camera
  * then moves, the second picture takes the pose halfway between the first
@@ -344,6 +344,7 @@
 #include "sdk/ninja/njkamui.h"
 #include "system/bitmap.h"
 #include "system/frame.h"
+#include "system/port.h"
 #include "system/task.h"
 #include "system/timer.h"
 #include "system/util.h"

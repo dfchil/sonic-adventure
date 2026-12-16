@@ -600,7 +600,7 @@ static void ice_bar_2_block_draw(struct task *task)
 #ifdef NONMATCHING
     /* the bar's callback draws, so the second picture's pass gives a block's
      * callback no earlier work. a block draws before it moves, so step 1
-     * draws it for that picture too, where port.h's FRAME_DRAWS says */
+     * draws it for that picture too, where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS()) {
         return;
     }
@@ -719,7 +719,7 @@ static void ice_bar_2_chips_draw(struct task *task)
 
 #ifdef NONMATCHING
     /* the chips move after the bar's step draws them, so step 1 draws them
-     * for the second picture too, where port.h's FRAME_DRAWS says */
+     * for the second picture too, where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS()) {
         return;
     }

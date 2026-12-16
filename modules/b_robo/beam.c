@@ -451,7 +451,7 @@ static void scorch_draw(struct task *task)
     /* the scorch counts and then draws. the laser makes one on any step, so
      * one that a split frame's step 1 makes drew nothing on step 0, and the
      * second picture's pass calls no callback of it. so the scorch draws on
-     * step 1 too, where port.h's FRAME_DRAWS says, between
+     * step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end. njDrawLine3D never calls
      * present_record, so nothing marks the scorch for the pass to skip.
      * where step 1 drew, as frame_later_draws says, its callback in the pass

@@ -88,7 +88,7 @@ static void satellite_draw(struct task *task)
         njRotateZ(NULL, QUARTER_TURN);
 #ifdef NONMATCHING
         /* the frame steps on after the draw, on a frame's first step alone.
-         * the second picture's pass draws it half a step back, as port.h's
+         * the second picture's pass draws it half a step back, as split.h's
          * HALFWAY_BACK says */
         draw_action(VARS(work)->action, HALFWAY_BACK(VARS(work)->frame, 1.0F));
 #else

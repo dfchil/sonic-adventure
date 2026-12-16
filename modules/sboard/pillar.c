@@ -297,7 +297,7 @@ static void pillar_draw(struct task *task)
 #ifdef NONMATCHING
     /* the pillar draws and then slides. while its smoke is its child, the
      * pass gives its callback none of what its last step found, so step 1
-     * draws it too, where port.h's FRAME_DRAWS says */
+     * draws it too, where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

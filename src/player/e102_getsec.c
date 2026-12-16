@@ -48,7 +48,7 @@ static void e102_getsec_step(struct task *task)
     /* the count has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprites for the second, where
      * step 0 raised them. step 1 draws the count for that picture where
-     * port.h's FRAME_DRAWS says, as that step raised it. its sprites, drawn
+     * split.h's FRAME_DRAWS says, as that step raised it. its sprites, drawn
      * between present_untimed's begin and end, stand there for step 0's.
      * where FRAME_DRAWS says not, the pass replays step 0's sprites */
     if (!FRAME_DRAWS()) {

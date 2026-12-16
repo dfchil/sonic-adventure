@@ -753,7 +753,7 @@ static void bubble_stream_step(struct task *task)
     /* the stream has no callback, and its bubbles sway and rise on a
      * frame's first step alone, ahead of its draw. step 1 draws each live
      * bubble half its rise on, halfway to where the next first step lifts
-     * it, where port.h's FRAME_DRAWS says. its sway takes rand(), so its x
+     * it, where split.h's FRAME_DRAWS says. its sway takes rand(), so its x
      * and z stay as the frame left them. a bubble no first step has swayed
      * has no x or z yet, and still its whole life, since a first step
      * spends a frame of each live bubble's ahead of its sway. so step 1
@@ -1014,7 +1014,7 @@ static void bubble_draw_sprite(NJS_POINT3 *pos, NJS_ARGB *color, Float width,
      * no callback, so the second picture's pass would replay its step 0
      * drops, and a big bubble that a split frame's step 1 lets go drew
      * nothing on step 0, so the pass calls no callback of it. so each draws
-     * on step 1 too, where port.h's FRAME_DRAWS says, between
+     * on step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end. its sprites are the second picture's
      * own, and stand for those its task drew on step 0. bubble_sprite's
      * place and scale are set ahead of each draw, which reads them alone */

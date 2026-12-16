@@ -7,6 +7,9 @@
 #include "hud/life_gauge.h"
 #include "stage/stage.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 
 #define TEXT_1_LENGTH 12

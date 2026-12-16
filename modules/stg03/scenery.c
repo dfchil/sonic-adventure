@@ -645,7 +645,7 @@ static void twinkle_flag_draw(struct task *task)
 #ifdef NONMATCHING
             /* the frame steps on after the draw, on a frame's first step
              * alone. the second picture's pass draws it half a step back,
-             * as port.h's HALFWAY_BACK says */
+             * as split.h's HALFWAY_BACK says */
             draw_shape_motion(
                 FLAG(work)->action->object, FLAG(work)->action->motion,
                 FLAG(work)->shape,
@@ -761,7 +761,7 @@ static void twinkle_flag_lamp_draw(struct task *task)
 #ifdef NONMATCHING
             /* the frame steps on after the draw, on a frame's first step
              * alone. the second picture's pass draws it half a step back,
-             * as port.h's HALFWAY_BACK says */
+             * as split.h's HALFWAY_BACK says */
             draw_shape_motion(
                 FLAG(work)->action->object, FLAG(work)->action->motion,
                 FLAG(work)->shape,

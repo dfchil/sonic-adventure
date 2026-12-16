@@ -143,7 +143,7 @@ void shots_draw(struct task *task)
     NJS_SPRITE sprite;
 #ifdef NONMATCHING
     /* shots_step draws, then moves the shots, on each step. step 1 draws
-     * them too where port.h's FRAME_DRAWS says, as that step found them, for
+     * them too where split.h's FRAME_DRAWS says, as that step found them, for
      * the second picture. where it says not, the second picture's pass draws
      * them by this, as the frame left them */
     if (FRAME_DRAWS()) {

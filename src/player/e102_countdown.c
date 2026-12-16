@@ -47,7 +47,7 @@ static void countdown_draw(struct task *task)
 #ifdef NONMATCHING
     /* the countdown has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, replays step 0's 2D for the second. step 1
-     * draws the countdown for that picture where port.h's FRAME_DRAWS says,
+     * draws the countdown for that picture where split.h's FRAME_DRAWS says,
      * as that step opened it and the time pulsed. its njDrawSprite2D sprites,
      * drawn between present_untimed's begin and end, stand there for step
      * 0's. where FRAME_DRAWS says not, the pass replays step 0's 2D */

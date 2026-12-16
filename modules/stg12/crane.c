@@ -471,7 +471,7 @@ static void shelter_crane_draw(struct task *task)
 #endif
 #ifdef NONMATCHING
     /* the crane carries a player by hand, and Amy and E-102 draw on step 1.
-     * so the crane does too, where port.h's FRAME_DRAWS says, at the place
+     * so the crane does too, where split.h's FRAME_DRAWS says, at the place
      * their draws hang from */
     if (!FRAME_DRAWS()) {
         return;

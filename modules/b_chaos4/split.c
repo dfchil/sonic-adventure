@@ -546,7 +546,7 @@ static void return_drop_draw(struct task *task)
     /* the drop moves and then draws. a piece makes its drops on one step,
      * so those a split frame's step 1 makes drew nothing on step 0, and the
      * second picture's pass calls no callback of theirs. so the drop draws
-     * on step 1 too, where port.h's FRAME_DRAWS says, between
+     * on step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end. its sprite is the second picture's
      * own, and stands for the one its task drew on step 0 */
     if (FRAME_DRAWS()) {

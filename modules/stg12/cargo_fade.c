@@ -7,6 +7,9 @@
 /* the sprite's generated data names hotshelter4_texlist */
 #include "stg12/texlists.h" /* NOLINT(misc-include-cleaner) */
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 
 #define FADE_SPEED 0.01F /* the alpha the fade gains or loses each step */

@@ -24,6 +24,9 @@
 #if REGION > REGION_JAPAN
 #include "system/frame.h"
 #endif
+#ifdef NONMATCHING
+#include "system/split.h"
+#endif
 #include "system/task.h"
 #include "system/texlists.h" /* NOLINT(misc-include-cleaner) */
 #include "system/texture.h"

@@ -155,7 +155,7 @@ static void sand_smoke_draw(struct task *task)
 #ifdef NONMATCHING
     /* the smoke draws and then fades and steps its frame, in a record the
      * pass gives no earlier value of. so step 1 draws its sprites too,
-     * where port.h's FRAME_DRAWS says */
+     * where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS()) {
         return;
     }

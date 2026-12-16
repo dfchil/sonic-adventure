@@ -80,7 +80,7 @@ static void spark_draw_still(const struct task_work *work)
 }
 
 /* the spark's callback, which its step 1 names only in a split frame whose
- * step 1 draws nothing, as port.h's frame_later_draws says. the second
+ * step 1 draws nothing, as split.h's frame_later_draws says. the second
  * picture's pass calls it where step 0 drew the spark in view, and its run
  * of the step draws the spark as step 1 draws it in the other split frames.
  * SEGA's pause, which may call it too, draws nothing of it, as shipped */
@@ -126,7 +126,7 @@ static void spark_step(struct task *task)
     /* the spark draws Ninja's line, which no record keeps for a replay. so
      * the second picture of a split frame, a frame of play shown as two
      * pictures, shows no spark unless the spark draws one for it. step 1
-     * draws the spark for that picture where port.h's FRAME_DRAWS says, half
+     * draws the spark for that picture where split.h's FRAME_DRAWS says, half
      * its next move on from where step 0 left it: a spark moves on step 0
      * alone, as shipped. in a split frame where FRAME_DRAWS says not, step 1
      * names spark_redraw the spark's callback, and the pass's run draws it

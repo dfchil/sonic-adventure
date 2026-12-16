@@ -38,6 +38,9 @@
 #include "stage/stage.h"
 #include "system/frame.h"
 #include "system/pad.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/util.h"
 #include "vmu/vibration.h"
@@ -913,7 +916,7 @@ static void draw(struct task_work *work, struct chaos *state)
 
     /* he has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's draws of him for the second.
-     * step 1 draws him for that picture where port.h's FRAME_DRAWS says, as
+     * step 1 draws him for that picture where split.h's FRAME_DRAWS says, as
      * his own step posed and welded him, and the pass then leaves him to
      * that draw. where it says not, the pass replays step 0's draws. step 0
      * alone animates his surface, updates his ribbon and steps his arm's

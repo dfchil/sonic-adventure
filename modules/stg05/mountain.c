@@ -414,7 +414,7 @@ static void knuckles_tutorial_draw(struct task *task)
 #ifdef NONMATCHING
     /* the tutorial has no callback, so the second picture's pass would
      * replay the prompts as step 0 drew them, and their slide would show at
-     * 30 Hz. so they draw on step 1 too, where port.h's FRAME_DRAWS says,
+     * 30 Hz. so they draw on step 1 too, where split.h's FRAME_DRAWS says,
      * between present_untimed's begin and end. the two njDrawSprite2D
      * sprites are all the 2D the tutorial draws, so they stand for its step
      * 0 2D in the second picture. step 1 counts no draw off the tick */

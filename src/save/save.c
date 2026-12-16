@@ -9,6 +9,9 @@
 #include "save/minigame.h"
 #include "save/save.h"
 #include "stage/stage.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the stage records before E-102's, whose best time is the least. E-102's
  * keep the time left, so their best is the most */

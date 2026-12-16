@@ -18,6 +18,9 @@
 #include "stg09/casino.h"
 #include "stg09/flies.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/util.h"
 

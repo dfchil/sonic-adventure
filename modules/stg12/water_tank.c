@@ -463,7 +463,7 @@ static void water_tank_piece_draw(struct task *task)
 #ifdef NONMATCHING
     /* the piece's step turns it, draws it and then moves it. its parent's
      * callback keeps the pass from giving it what its last step found, so
-     * step 1 draws it too, where port.h's FRAME_DRAWS says */
+     * step 1 draws it too, where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

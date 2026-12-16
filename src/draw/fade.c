@@ -12,6 +12,9 @@
 #include "system/task.h"
 #include "system/texlists.h"
 #include "system/texture.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* njDrawPolygon2D's attributes for the quads: see-through, see-through with
  * a texture, and textured but solid, as the game over's banner draws */

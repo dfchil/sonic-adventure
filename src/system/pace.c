@@ -13,6 +13,7 @@
 #include "sa_dc.h"
 #include "stage/stage.h"
 #include "system/frame.h"
+#include "system/port.h"
 
 Float port_view_aspect = 1.0F;
 Int port_split_wanted;

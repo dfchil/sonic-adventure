@@ -11,6 +11,7 @@
 
 #include "system/chord.h"
 #include "system/pad.h"
+#include "system/port.h"
 #include "system/timer.h"
 
 #define CHORD (PDD_DGT_TL | PDD_DGT_TR)

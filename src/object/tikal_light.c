@@ -375,7 +375,7 @@ static void tikal_light_draw_sprite(NJS_SPRITE *sprite, NJS_POINT3 *pos,
      * sheds sparks on each step, and its owner may leave a flash on any, so
      * a split frame's step 1 makes some that drew nothing on step 0, and the
      * second picture's pass calls none of their callbacks. so each draws on
-     * step 1 too, where port.h's FRAME_DRAWS says, between
+     * step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end. its sprite is the second picture's
      * own, and stands for the one its task drew on step 0. the sprite's
      * place and scale are set ahead of each draw, which reads them alone */

@@ -49,6 +49,9 @@
 #include "stg12/act3_object_list.h"
 #include "system/loader.h"
 #include "system/task.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the leave range, squared, of a task without a placement */
 #define LEAVE_RANGE (410.0F * 410.0F)

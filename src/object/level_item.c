@@ -35,6 +35,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #define TEXT_1_LENGTH 21
 #define TEXT_2_LENGTH 25

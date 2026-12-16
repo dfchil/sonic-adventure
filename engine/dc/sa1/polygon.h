@@ -8,10 +8,10 @@
 #define SA1_POLYGON_H
 
 #include <kamui.h>
-/* ninja.h gives dreamcast.h's 16:9 names, through port.h */
 #include <ninja.h>
 #include <sg_xpt.h>
 
+#include "dreamcast.h"
 #include "sa1/strip.h"
 #include "sa_dc.h"
 #include "sa_sa1.h"

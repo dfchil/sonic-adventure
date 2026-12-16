@@ -650,7 +650,7 @@ static void shot_flash_draw(struct task *task)
 #ifdef NONMATCHING
     /* the flash has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprite for the second, at step
-     * 0's size. step 1 draws the flash for that picture where port.h's
+     * 0's size. step 1 draws the flash for that picture where split.h's
      * FRAME_DRAWS says, as that step shrank it. its sprite, drawn between
      * present_untimed's begin and end, stands there for step 0's. where
      * FRAME_DRAWS says not, the pass replays step 0's sprite */

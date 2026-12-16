@@ -333,7 +333,7 @@ static void small_cactus_piece_draw(struct task *task)
 #ifdef NONMATCHING
     /* the piece draws and then flies. its parent's callback keeps the pass
      * from giving it what its last step found, so step 1 draws it too,
-     * where port.h's FRAME_DRAWS says */
+     * where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS()) {
         return;
     }

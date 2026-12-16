@@ -7,6 +7,9 @@
 #include "minicart/object_textures.h" /* NOLINT(misc-include-cleaner) */
 #include "save/minigame.h"
 #include "system/texlists.h" /* NOLINT(misc-include-cleaner) */
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the texture is a strip of glyphs, each GLYPH_TEXELS wide. the digits 0
  * to 9 come first, then a colon, a plus and a minus */

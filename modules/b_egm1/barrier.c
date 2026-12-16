@@ -140,7 +140,7 @@ void egg_hornet_barrier_draw(struct barrier *barrier)
         njSetTexture(&egm1barrier_texlist);
 #ifdef NONMATCHING
         /* the second picture's pass skips the boss's callback where step 1
-         * drew the boss, so step 1 draws the barrier too, where port.h's
+         * drew the boss, so step 1 draws the barrier too, where split.h's
          * FRAME_DRAWS says */
         if (FRAME_DRAWS()) {
             present_untimed(TRUE);

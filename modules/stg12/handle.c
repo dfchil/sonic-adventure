@@ -180,7 +180,7 @@ static void handle_draw(struct task *task)
 #ifdef NONMATCHING
     /* the handle draws and then follows Amy's stick, and a lift moves the
      * handle it carries after the handle's step. so step 1 draws it too,
-     * where port.h's FRAME_DRAWS says */
+     * where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

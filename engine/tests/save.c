@@ -17,6 +17,7 @@
 #include "stage/stage.h"
 #include "system/chord.h"
 #include "system/timer.h"
+#include "system/port.h"
 
 /* what a save keeps and loads of the game's progress, which no check reads */
 int play_time;

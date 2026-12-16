@@ -636,7 +636,7 @@ static void fan_bits_draw(struct task_work *work)
 
 #ifdef NONMATCHING
     /* where step 1 drew the fan, the second picture's pass skips its
-     * callback. so step 1 draws the bits too, where port.h's FRAME_DRAWS
+     * callback. so step 1 draws the bits too, where split.h's FRAME_DRAWS
      * says */
     if (!FRAME_DRAWS()) {
         return;

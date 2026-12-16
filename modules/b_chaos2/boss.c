@@ -2068,7 +2068,7 @@ static void chaos2_draw(struct task *task)
     NJS_ACTION *action;
 #ifdef NONMATCHING
     /* a split frame is a frame of play shown as two pictures, and step 1
-     * draws his models for the second where port.h's FRAME_DRAWS says. his
+     * draws his models for the second where split.h's FRAME_DRAWS says. his
      * blink reads the parity of his steps, which his step counts after
      * this draw, so step 1 would find the other parity and each picture
      * would blink by turns. step 1's draw takes the count step 0's found,

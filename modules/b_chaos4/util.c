@@ -277,7 +277,7 @@ static void effect_sprite_draw(struct task *task)
     /* the sprite moves and then draws. splashes start on any step, so one
      * that a split frame's step 1 starts drew nothing on step 0, and the
      * second picture's pass calls no callback of it. so the sprite draws on
-     * step 1 too, where port.h's FRAME_DRAWS says, between
+     * step 1 too, where split.h's FRAME_DRAWS says, between
      * present_untimed's begin and end. it is the second picture's own, and
      * stands for the one its task drew on step 0 */
     if (FRAME_DRAWS()) {

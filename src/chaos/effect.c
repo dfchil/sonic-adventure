@@ -212,7 +212,7 @@ static void chaos_flash_step(struct task *task)
     /* the flash has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprite for the second, at step
      * 0's frame and place. step 1 draws the flash for that picture where
-     * port.h's FRAME_DRAWS says, at the point it follows. its sprite, drawn
+     * split.h's FRAME_DRAWS says, at the point it follows. its sprite, drawn
      * between present_untimed's begin and end, stands there for step 0's.
      * where FRAME_DRAWS says not, the pass replays step 0's sprite */
     if (FRAME_DRAWS()) {
@@ -268,7 +268,7 @@ static void chaos_flash_step(struct task *task)
     /* the flash has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprite for the second, at step
      * 0's frame and place. step 1 draws the flash for that picture where
-     * port.h's FRAME_DRAWS says, at the point it follows. its sprite, drawn
+     * split.h's FRAME_DRAWS says, at the point it follows. its sprite, drawn
      * between present_untimed's begin and end, stands there for step 0's.
      * where FRAME_DRAWS says not, the pass replays step 0's sprite */
     if (!FRAME_DRAWS()) {
@@ -428,7 +428,7 @@ static void chaos_sparks_draw(struct task *task)
     /* the drawer has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, would replay step 0's sprites for the
      * second. the drawer lives on from step 0, and on step 1 draws the
-     * sparks that step listed for that picture where port.h's FRAME_DRAWS
+     * sparks that step listed for that picture where split.h's FRAME_DRAWS
      * says. its sprites, drawn between present_untimed's begin and end, are
      * that picture's own. chaos_drawer_end then deletes it so that no
      * picture replays step 0's beside them. where FRAME_DRAWS says not, it
@@ -653,7 +653,7 @@ void chaos_spot_step(struct task *task)
 #ifdef NONMATCHING
     /* the spot has no callback, so the pass of a split frame, a frame of
      * play shown as two pictures, replays step 0's sprite for the second.
-     * step 1 draws the spot for that picture where port.h's FRAME_DRAWS
+     * step 1 draws the spot for that picture where split.h's FRAME_DRAWS
      * says, as its own fade finds it. its sprite, drawn between
      * present_untimed's begin and end, stands there for step 0's. where
      * FRAME_DRAWS says not, the pass replays step 0's sprite */

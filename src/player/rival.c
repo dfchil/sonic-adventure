@@ -29,6 +29,9 @@
 #include "system/frame.h"
 #include "system/math.h"
 #include "system/pad.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/util.h"
 #include "vmu/vibration.h"

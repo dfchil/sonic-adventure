@@ -1630,7 +1630,7 @@ static void zero_draw(struct task *task)
 #endif
 
 #ifdef NONMATCHING
-    /* step 1 draws the hand in ZERO_THROW and ZERO_REEL, where port.h's
+    /* step 1 draws the hand in ZERO_THROW and ZERO_REEL, where split.h's
      * FRAME_DRAWS says. the second picture's pass then skips this callback,
      * so step 1 draws Zero too. the pass's calls after that, Zero's own and
      * its reflections', draw nothing. a fully hurt Zero draws through Ninja,
@@ -2003,7 +2003,7 @@ static void zero_sweep_step(struct task *task)
     }
 #ifdef NONMATCHING
     /* no callback draws the sweep for the second picture's pass. step 1
-     * draws it for that picture where port.h's FRAME_DRAWS says */
+     * draws it for that picture where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS()) {
         return;
     }
@@ -2058,7 +2058,7 @@ static void zero_scorch_step(struct task *task)
     }
 #ifdef NONMATCHING
     /* no callback draws the scorch for the second picture's pass. step 1
-     * draws it for that picture where port.h's FRAME_DRAWS says */
+     * draws it for that picture where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS()) {
         return;
     }
@@ -2172,7 +2172,7 @@ static void zero_marker_step(struct task *task)
     }
 #ifdef NONMATCHING
     /* no callback draws the marker for the second picture's pass. step 1
-     * draws it for that picture where port.h's FRAME_DRAWS says */
+     * draws it for that picture where split.h's FRAME_DRAWS says */
     if (!FRAME_DRAWS()) {
         return;
     }
@@ -2703,7 +2703,7 @@ static void zero_hirame_step(struct task *task)
     /* the mark has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprite for the second, where
      * step 0 found what the mark follows. step 1 draws the mark for that
-     * picture where port.h's FRAME_DRAWS says. its sprite, drawn between
+     * picture where split.h's FRAME_DRAWS says. its sprite, drawn between
      * present_untimed's begin and end, stands there for step 0's. step 0 alone
      * moves the mark's frame on, as shipped. where FRAME_DRAWS says not, the
      * pass replays step 0's sprite */
@@ -2785,7 +2785,7 @@ static void zero_hirame_step(struct task *task)
     /* the mark has no callback, so the pass of a split frame, a frame of play
      * shown as two pictures, replays step 0's sprite for the second, where
      * step 0 found what the mark follows. step 1 draws the mark for that
-     * picture where port.h's FRAME_DRAWS says. its sprite, drawn between
+     * picture where split.h's FRAME_DRAWS says. its sprite, drawn between
      * present_untimed's begin and end, stands there for step 0's. step 0 alone
      * moves the mark's frame on, as shipped. where FRAME_DRAWS says not, the
      * pass replays step 0's sprite */
@@ -2925,7 +2925,7 @@ static void zero_shock_step(struct task *task)
 #ifdef NONMATCHING
     /* the wave has no callback, so a split frame's pass replays step 0's draw
      * of it for the second picture, at step 0's radius. step 1 draws the wave
-     * for that picture where port.h's FRAME_DRAWS says, as that step widened
+     * for that picture where split.h's FRAME_DRAWS says, as that step widened
      * it. step 0 alone turns the wave and changes its texture, as shipped.
      * where FRAME_DRAWS says not, the pass replays step 0's draw */
     if (FRAME_DRAWS()) {
@@ -3020,7 +3020,7 @@ static void zero_shock_step(struct task *task)
 #ifdef NONMATCHING
     /* the wave has no callback, so a split frame's pass replays step 0's draw
      * of it for the second picture, at step 0's radius. step 1 draws the wave
-     * for that picture where port.h's FRAME_DRAWS says, as that step widened
+     * for that picture where split.h's FRAME_DRAWS says, as that step widened
      * it. step 0 alone turns the wave and changes its texture, as shipped.
      * where FRAME_DRAWS says not, the pass replays step 0's draw */
     if (FRAME_DRAWS()) {

@@ -20,6 +20,9 @@
 #include "system/task.h"
 #include "system/util.h"
 #include "vmu/vibration.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_MODEL bumper_model;
 extern NJS_MODEL bumper_lit_model;

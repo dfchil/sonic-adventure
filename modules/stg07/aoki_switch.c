@@ -154,7 +154,7 @@ void aoki_switch_step(struct task *task)
 #ifdef NONMATCHING
             /* the switch draws before it runs, so the second picture's pass
              * would draw it a step ahead. in a split frame, which shows two
-             * pictures, a step draws it only where port.h's FRAME_DRAWS
+             * pictures, a step draws it only where split.h's FRAME_DRAWS
              * says */
             if (!frame_split || FRAME_DRAWS()) {
                 aoki_switch_draw(task);

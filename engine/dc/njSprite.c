@@ -17,6 +17,7 @@
 #include "engine/dc/njsprite.h"
 #include "sa1/sprite.c"
 #include "sdk/ninja/njkamui.h"
+#include "system/port.h"
 
 /* do nothing, since the sprites keep no state */
 void njInitSprite(void)

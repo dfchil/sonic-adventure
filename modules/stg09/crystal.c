@@ -10,6 +10,9 @@
 #include "stg09/crystal.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_OBJECT casino_crystal_object;
 

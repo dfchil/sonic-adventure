@@ -894,7 +894,7 @@ static void core_draw(struct task *task)
     if (drops_recalled) {
 #ifdef NONMATCHING
         /* step 1 draws the core for a split frame's second picture where
-         * port.h's FRAME_DRAWS says, and finds the count a step on from
+         * split.h's FRAME_DRAWS says, and finds the count a step on from
          * step 0's. it reads the count step 0 found, so each picture shows
          * white as the shipped one does */
         if ((chaos_record->steps - (frame_step != 0 && FRAME_DRAWS())) & 1) {

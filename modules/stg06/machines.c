@@ -15,6 +15,9 @@
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 extern NJS_ACTION meka_action;
 extern NJS_ACTION tutu_action;
@@ -55,7 +58,7 @@ static void machine_draw(struct task *task)
         texture_set_stage();
 #ifdef NONMATCHING
         /* the frame steps on after the draw, on a frame's first step alone.
-         * the second picture's pass draws it half a step back, as port.h's
+         * the second picture's pass draws it half a step back, as split.h's
          * HALFWAY_BACK says */
         draw_action(ACTION(work)->action,
                     HALFWAY_BACK(ACTION(work)->frame, 1.0F));

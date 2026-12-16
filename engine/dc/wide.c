@@ -13,6 +13,7 @@
 #include "main.h"
 #include "sa_dc.h"
 #include "system/frame.h"
+#include "system/port.h"
 
 enum wide_mode wide_applied;
 /* the window the game last asked, SA_ASPECT_*, and the 16:9 mode

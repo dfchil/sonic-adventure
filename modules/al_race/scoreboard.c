@@ -16,6 +16,9 @@
 #if REGION > REGION_JAPAN
 #include "system/language.h"
 #endif
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/texlists.h"
 #include "system/util.h"
 

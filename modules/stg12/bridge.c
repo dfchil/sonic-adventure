@@ -321,7 +321,7 @@ static void shelter_bridge_draw(struct task *task)
 #ifdef NONMATCHING
     /* the bridge draws and then turns and slides. its children keep the
      * pass from giving it what its last step found, so step 1 draws it
-     * too, where port.h's FRAME_DRAWS says */
+     * too, where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else
@@ -508,7 +508,7 @@ static void shelter_bridge_arm_draw(struct task *task)
 
 #ifdef NONMATCHING
     /* the arm draws and then follows the bridge, which draws on step 1
-     * too. so the arm does, where port.h's FRAME_DRAWS says */
+     * too. so the arm does, where split.h's FRAME_DRAWS says */
     if (FRAME_DRAWS()) {
         present_untimed(TRUE);
 #else

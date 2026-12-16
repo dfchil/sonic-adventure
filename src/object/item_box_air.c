@@ -24,6 +24,9 @@
 #include "system/texlists.h"
 #include "system/texture.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 /* the box's work->mode */
 enum box_mode {

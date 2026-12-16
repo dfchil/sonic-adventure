@@ -18,6 +18,9 @@
 #include "stg01/school.h"
 #include "system/cache.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"

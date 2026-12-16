@@ -9,6 +9,9 @@
 #if REGION > REGION_JAPAN
 #include "system/frame.h"
 #endif
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 
 /* the white's modes, in work->mode, in the order it runs them */

@@ -14,6 +14,9 @@
 #include "stg03/mirror.h"
 #include "system/task.h"
 #include "system/util.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 
 #define MIRROR_COUNT 5
 

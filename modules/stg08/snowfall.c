@@ -157,7 +157,7 @@ static void snowfall_flake_step(struct task *task)
     }
 #ifdef NONMATCHING
     /* a flake has no callback, so the second picture's pass would replay
-     * its step 0 sprite. step 1 draws it for that picture where port.h's
+     * its step 0 sprite. step 1 draws it for that picture where split.h's
      * FRAME_DRAWS says. between present_untimed's begin and end, its sprite
      * stands there for step 0's */
     if (FRAME_DRAWS()) {

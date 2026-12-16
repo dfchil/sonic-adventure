@@ -9,6 +9,9 @@
 #include "object/models.h"
 #include "player/player.h"
 #include "system/frame.h"
+#ifdef NONMATCHING
+#include "system/port.h"
+#endif
 #include "system/task.h"
 #include "system/texture.h"
 #include "system/util.h"
